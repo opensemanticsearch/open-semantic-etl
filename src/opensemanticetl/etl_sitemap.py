@@ -34,6 +34,7 @@ class Connector_Sitemap(Connector_Web):
         self.read_configfile('/etc/opensemanticsearch/etl')
         self.read_configfile('/etc/opensemanticsearch/etl-webadmin')
         self.read_configfile('/etc/opensemanticsearch/etl-custom')
+        self.read_configfile('/etc/opensemanticsearch/facets')
         self.read_configfile('/etc/opensemanticsearch/enhancer-ocr')
         self.read_configfile('/etc/opensemanticsearch/enhancer-rdf')
         self.read_configfile('/etc/opensemanticsearch/connector-web')
